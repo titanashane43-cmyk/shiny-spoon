@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open when letters</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Nunito:wght@600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Open when…</h1>
+    <p class="hint">Pick the envelope that fits how you feel today.</p>
+    <div id="mailbox" class="mailbox"></div>
+  </main>
+
+  <dialog id="letter" aria-labelledby="letter-title">
+    <div id="letter-friend" class="friend peek"></div>
+    <article class="paper">
+      <h2 id="letter-title"></h2>
+      <p id="letter-body"></p>
+      <p id="letter-sign" class="sign"></p>
+      <button id="close" type="button">Tuck it back in</button>
+    </article>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
